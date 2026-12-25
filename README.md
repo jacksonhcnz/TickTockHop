@@ -1,0 +1,1 @@
+Tick Tock Hop is a browser puzzle game inspired by ClockWerx/Spin Doctor, where you swing a rotating clock hand from dot to dot to reach the goal while dodging enemies, mines and traps. It has two campaigns, practice levels, a level editor, shareable level codes and controller support.
